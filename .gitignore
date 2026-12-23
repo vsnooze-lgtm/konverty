@@ -1,0 +1,20 @@
+# Сборка Swift
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
+._*
+
+# Локальные данные приложения (на случай запуска из папки проекта)
+settings.json
+tracking.json
+letters.json
+contacts.json
+history.json
+
+# Выходные файлы
+output/
+*.pdf
