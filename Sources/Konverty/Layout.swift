@@ -317,7 +317,7 @@ enum Layout {
                          label2: "Куда", address: recipient.address, index: recipient.index,
                          boxW: recipBoxW, alignRight: false)
 
-        drawStencil(ctx, digits: sender.index)
+        drawStencil(ctx, digits: recipient.index)
     }
 
     static func renderPDF(sender: Contact, recipient: Contact) -> Data? {
